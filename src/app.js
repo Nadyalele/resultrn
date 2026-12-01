@@ -197,6 +197,7 @@ const docs = {
     }
   }
 };
+app.use('/api-docs', swagger.serve, swagger.setup(docs));
 
 // ✅ РАСКОММЕНТИРОВАТЬ:
 app.use('/api/auth', require('./routes/authRoutes'));
