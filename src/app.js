@@ -4,6 +4,10 @@ const swagger = require('swagger-ui-express');
 
 const app = express();
 
+app.get('/', (req, res) => {
+  res.json({ message: 'Recipe Book API works!' });
+})
+
 app.use(cors());
 app.use(express.json());
 
